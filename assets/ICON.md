@@ -1,0 +1,5 @@
+# Icon
+
+An original generated app icon for Telemetry Lab. Built-in image generation was used with the following prompt, then the master was resized with macOS sips and packaged into ICNS PNG representations.
+
+> Create a polished original macOS application icon for Telemetry Lab, a professional Rust engineering tool for capturing and replaying industrial telemetry and testing anomaly scenarios. Square 1024×1024 artwork, transparent background outside an elegant large rounded-square app tile, tile centered and fills 87% of canvas. Midnight navy/slate tile with tasteful soft gradient, subtle bevel and a restrained fine grid; central bold clean aqua/cyan oscilloscope waveform with a single warm amber anomaly spike, integrated with two small connected node dots and a refined circular replay motif. Make the symbol immediately legible at 32px; sophisticated industrial software feel, modern dimensional enamel and controlled highlights, no tiny details, no letters, no text, no watermark, no surrounding objects or drop shadow extending far beyond tile. Icon asset, crisp edge, balanced composition, genuine transparent outer corners.

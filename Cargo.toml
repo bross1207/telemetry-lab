@@ -1,0 +1,23 @@
+[package]
+name = "telemetry-lab"
+version = "0.1.6"
+edition = "2024"
+description = "Capture, construct and replay industrial telemetry test scenarios"
+
+[dependencies]
+industrial-egui-theme = { path = "../industrial-egui-theme", version = "0.1.0" }
+eframe = "0.38.1"
+egui_plot = "0.39.0"
+egui_extras = "0.38.1"
+serde = { version = "1.0.230", features = ["derive"] }
+serde_json = { version = "1.0.157", features = ["float_roundtrip"] }
+rumqttc = { version = "0.25.1", default-features = false }
+rusqlite = { version = "0.44.0", features = ["bundled"] }
+chrono = { version = "0.4.46", features = ["serde"] }
+uuid = { version = "1.30.0", features = ["v4"] }
+rfd = "0.18.0"
+csv = "1.4.0"
+anyhow = "1.0.105"
+sha2 = "0.10.9"
+crossbeam-channel = "0.5.17"
+image = { version = "0.25.10", default-features = false, features = ["png"] }
