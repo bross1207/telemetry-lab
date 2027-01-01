@@ -4,6 +4,12 @@ A native Rust desktop workbench for capturing, constructing and replaying indust
 
 <img src="assets/icon-256.png" width="96" alt="Telemetry Lab app icon">
 
+## Download for macOS
+
+**[Download Telemetry Lab 0.1.6 (.dmg)](https://github.com/bross1207/telemetry-lab/releases/latest/download/Telemetry-Lab-0.1.6.dmg)** — Apple silicon (arm64).
+
+Open the DMG, drag **Telemetry Lab.app** into Applications, and launch it. No Rust toolchain is required. For the newest available version or release notes, visit [GitHub Releases](https://github.com/bross1207/telemetry-lab/releases/latest).
+
 Built with **egui**, **rumqttc**, **SQLite** and **egui_plot**. The first launch opens a synthetic three-minute WT-01 bearing-degradation scenario; no broker, cloud account or model is needed to explore it. All persistence is local, with optional Runboard trace integration.
 
 ![Scenario Builder with baseline vibration and a gradual bearing-degradation fault](docs/screenshots/scenario-builder.png)
